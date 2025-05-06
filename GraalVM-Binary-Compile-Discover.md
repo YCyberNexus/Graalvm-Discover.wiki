@@ -9,7 +9,12 @@ But on Windows, native image requires Visual Studio and Microsft Visual C++ (MSV
 
 ## 2.1 GraalVM compilation instance with gradle
 
-1. Gradle script configuration ande navive compile
+1. Gradle script configuration and navive compile
 
    I'm here to assume that you're using multi-module project structures, and there is only one main module.
 
+   First, the graalvm plugin is introduced in the `build.gradle` file under the project.
+
+   <img width="670" alt="image" src="https://github.com/user-attachments/assets/e64979a0-0778-4d08-8d4d-aa3dc9fd0d47" />
+
+   
